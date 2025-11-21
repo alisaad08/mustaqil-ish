@@ -1,0 +1,106 @@
+/* rubik */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+.forst {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #EFEFEF33;
+}
+
+.div__forst--text {
+    font-family: sans-serif;
+    font-size: 36px;
+}
+
+.b {
+    color: #FF7A50;
+}
+
+.div__second {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.div__second--btn {
+    border-radius: 10px;
+    padding: 20px 40px;
+    font-size: 20px;
+    border: none;
+    background-color: whitesmoke;
+
+}
+
+.div__second--btn:hover {
+    background-color: #FF7A50;
+}
+
+.div__second--btn:hover {
+    color: white;
+}
+
+.second {
+    display: flex;
+    justify-content: center;
+}
+
+.div__three {
+    width: 500px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.div__three--one {
+    height: 300px;
+    border: 2px solid whitesmoke;
+    border-radius: 15px;
+
+}
+
+.div__three--one:hover {
+    background-color: #508bff;
+}
+
+.div__three--img {
+    width: 200px;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.div__three--img:hover {
+    background-color: #508bff;
+}
+
+.three__one--stra {
+    width: 150px;
+}
+
+.three__one--text {
+    font-size: 15px;
+}
+
+.three__one--text--two {
+    font-size: 20px;
+}
+
+.three__one--btn {
+    margin-top: 12px;
+    margin-left: 60px;
+    padding: 5px 10px;
+    display: block;
+    border-radius: 10px;
+    border: none;
+}
+
+.three__one--btn:active {
+    color: white;
+    background-color: #FF7A50;
+    
+}
